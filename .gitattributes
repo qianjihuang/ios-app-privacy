@@ -1,3 +1,1 @@
 assets filter=lfs diff=lfs merge=lfs -text
-assets/pawmask-1-1-demo.MP4 filter=lfs diff=lfs merge=lfs -text
-assets/pawmask-1-1-demo-1.mov filter=lfs diff=lfs merge=lfs -text
